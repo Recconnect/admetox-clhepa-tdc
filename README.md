@@ -71,6 +71,10 @@ the main CatBoost, grouped into five independent runs and scored with
 `evaluate_many`. `--quick` runs a short smoke variant that writes separate
 smoke outputs.
 
+Verified: `--mode train` reproduces the committed per-seed vectors in
+`assets/clhepa_legs.npz` exactly (max abs diff 0.0, CatBoost is deterministic),
+so full retraining yields the same submission.
+
 ## Exact Reproduction
 
 Python 3.12.13 is the verified environment.

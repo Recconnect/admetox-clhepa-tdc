@@ -1,17 +1,12 @@
 {
-  "phase": "5run_tdc",
-  "method": "optimized_catboost_multitask_5runs",
-  "best_params": {
-    "iterations": 167,
-    "depth": 5,
-    "learning_rate": 0.0682,
-    "l2_leaf_reg": 1.0,
-    "bagging_temperature": 0.5,
-    "random_strength": 1.0,
-    "verbose": 0,
-    "allow_writing_files": false,
-    "thread_count": -1
-  },
+  "endpoint": "Clearance_Hepatocyte_AZ",
+  "metric": "Spearman",
+  "split": "official TDC scaffold split",
+  "sota": 0.536,
+  "protocol": "CatBoost(herg_maccs 4992d + multitask_micro); 15 seeds; runs = disjoint 3-seed windows",
+  "mode": "reproduce",
+  "quick": false,
+  "runs": 5,
   "seeds": [
     1,
     2,
@@ -29,9 +24,7 @@
     14,
     15
   ],
-  "n_runs": 5,
-  "window": 3,
-  "per_run_spearman": [
+  "individual_spearman": [
     0.5519721722848262,
     0.5477563627339072,
     0.5510933885482258,
@@ -44,8 +37,17 @@
     "mean": 0.554,
     "std": 0.007
   },
-  "sota": 0.536,
-  "gap_to_sota": 0.01828616276830486,
+  "gap_to_sota": 0.018000000000000016,
   "beat_sota": true,
-  "timestamp": "2026-08-12 21:09:44"
+  "dataset_sha256": "c1819acfd60ec277b39f47df10f54bf220603c6a3953b99aaf12bd64e239670b",
+  "environment": {
+    "python": "3.12.13",
+    "platform": "Windows-11-10.0.28000-SP0",
+    "numpy": "2.4.6",
+    "scikit_learn": "1.9.0",
+    "rdkit": "2026.03.4",
+    "catboost": "1.2.10"
+  },
+  "recorded_at": "2026-08-13T19:29:58.528520",
+  "runtime_seconds": 0.08383417129516602
 }
